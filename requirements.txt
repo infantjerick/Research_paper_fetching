@@ -11,3 +11,4 @@ torchvision
 huggingface-hub
 python-dotenv
 pymupdf
+openai
