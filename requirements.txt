@@ -1,0 +1,11 @@
+streamlit
+sentence-transformers
+transformers
+torch
+faiss-cpu
+numpy
+pandas
+requests
+feedparser
+beautifulsoup4
+scikit-learn
